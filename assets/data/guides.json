@@ -1,0 +1,58 @@
+[
+  {
+    "id": "akademik",
+    "title": "Kenali Sistem Akademik",
+    "category": "Akademik",
+    "description": "Pahami KRS, KHS, kalender akademik, dan portal mahasiswa sejak awal.",
+    "icon": "school",
+    "color": "#4169E1",
+    "duration": "5 menit",
+    "steps": [
+      "Login ke portal akademik kampus.",
+      "Periksa kalender akademik dan jadwal penting.",
+      "Catat periode pengisian KRS dan evaluasi KHS."
+    ]
+  },
+  {
+    "id": "organisasi",
+    "title": "Mulai Ikut Organisasi",
+    "category": "Kehidupan Kampus",
+    "description": "Cari komunitas yang sesuai minat dan atur waktu agar kuliah tetap prioritas.",
+    "icon": "groups",
+    "color": "#E58A3A",
+    "duration": "4 menit",
+    "steps": [
+      "Lihat daftar UKM dan organisasi mahasiswa.",
+      "Datang ke sesi perkenalan atau open house.",
+      "Pilih satu kegiatan yang realistis dengan jadwalmu."
+    ]
+  },
+  {
+    "id": "belajar",
+    "title": "Bangun Rutinitas Belajar",
+    "category": "Belajar",
+    "description": "Gunakan jadwal mingguan sederhana dan pecah tugas besar menjadi bagian kecil.",
+    "icon": "menu_book",
+    "color": "#258A76",
+    "duration": "6 menit",
+    "steps": [
+      "Tulis jadwal kuliah dan tenggat tugas.",
+      "Sisihkan waktu belajar singkat setelah kelas.",
+      "Evaluasi rutinitas setiap akhir pekan."
+    ]
+  },
+  {
+    "id": "pertemanan",
+    "title": "Bangun Relasi Positif",
+    "category": "Kehidupan Kampus",
+    "description": "Mulai dari menyapa teman sekelas, berdiskusi, dan saling membantu.",
+    "icon": "handshake",
+    "color": "#A05CC7",
+    "duration": "3 menit",
+    "steps": [
+      "Perkenalkan diri kepada teman sekelompok.",
+      "Ikut diskusi kelas dengan sopan.",
+      "Jaga komunikasi dan saling menghargai perbedaan."
+    ]
+  }
+]
